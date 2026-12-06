@@ -1,5 +1,5 @@
 import { useMemo, useState } from 'react';
-import { Megaphone, Users, UserRound } from 'lucide-react';
+import { Megaphone, Users } from 'lucide-react';
 import { conversations } from '@/lib/mockData';
 import { Avatar, Flags } from '@/components/ui';
 import { EmptyState } from '@/components/States';

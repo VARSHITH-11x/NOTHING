@@ -2,7 +2,7 @@
  * Static demo content for the design preview only.
  * This is NOT production data - it stands in for the future backend integration.
  */
-import type { ActivityItem, BlockedUser, ConnectionRequest, Contact, Conversation, Fact, Quote } from './types';
+import type { ActivityItem, BlockedUser, ConnectionRequest, Contact, Conversation } from './types';
 
 export const me: Contact = {
   id: 'me',

@@ -31,10 +31,10 @@ export function ErrorState({ message, onRetry }: { message: string; onRetry?: ()
   );
 }
 
-export function EmptyState({ icon, title, body }: { icon: React.ReactNode; title: string; body?: string }) {
+export function EmptyState({ icon, title, body }: { icon?: React.ReactNode; title: string; body?: string }) {
   return (
     <div className="flex flex-col items-center justify-center gap-2 py-10 text-center px-4">
-      <div className="text-ink-400">{icon}</div>
+      {icon && <div className="text-ink-400">{icon}</div>}
       <p className="text-sm font-medium">{title}</p>
       {body && <p className="text-xs text-ink-500 max-w-xs">{body}</p>}
     </div>

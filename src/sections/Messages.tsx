@@ -3,7 +3,8 @@ import { MessageSquarePlus, Search } from 'lucide-react';
 import { ConversationList } from './messages/ConversationList';
 import { ChatView } from './messages/ChatView';
 import { ConversationInfo } from './messages/ConversationInfo';
-import { conversations, type Conversation } from '@/lib/mockData';
+import { conversations } from '@/lib/mockData';
+import type { Conversation } from '@/lib/types';
 import { EmptyState } from '@/components/States';
 
 export function Messages() {

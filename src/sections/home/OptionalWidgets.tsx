@@ -1,4 +1,4 @@
-import { useEffect, useState } from 'react';
+import { useState } from 'react';
 import { CloudSun, MapPin, Music2, RefreshCw, X, HelpCircle } from 'lucide-react';
 import { WidgetCard } from '@/components/WidgetCard';
 

@@ -2,7 +2,7 @@ import { ArrowDown, ArrowUp, RotateCcw, SlidersHorizontal, X } from 'lucide-reac
 import { Sheet } from '@/components/Sheet';
 import { Toggle } from '@/components/ui';
 import { QUOTE_CATEGORIES } from '@/lib/catalog';
-import { useWorkspace, ALL_WIDGET_IDS } from '@/context/WorkspaceContext';
+import { useWorkspace } from '@/context/WorkspaceContext';
 import type { UserPreferences } from '@/lib/supabase';
 
 const WIDGET_LABELS: Record<string, string> = {
@@ -10,6 +10,7 @@ const WIDGET_LABELS: Record<string, string> = {
   fact: 'Fact of the Day',
   goals: 'Daily Goals',
   conversations: 'Recent Conversations',
+  connectionActivity: 'Connection Activity',
   activity: 'Recent Activity',
   quickActions: 'Quick Actions',
   weather: 'Weather (optional)',

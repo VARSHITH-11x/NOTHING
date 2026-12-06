@@ -64,6 +64,7 @@ export function Home({ onNavigate }: { onNavigate: (s: Section) => void }) {
       fact: <FactOfTheDay />,
       goals: <DailyGoals />,
       conversations: <RecentConversations onOpen={openConversation} />,
+      connectionActivity: <ConnectionActivity onNavigate={onNavigate} />,
       activity: (
         <WidgetCard title="Recent Activity" compact>
           <ul className="divide-y divider -mx-5 px-5">

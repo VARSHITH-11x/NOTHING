@@ -1,8 +1,8 @@
 import { createContext, useContext, useEffect, useMemo, useState, type ReactNode } from 'react';
-import { fetchProfile, fetchPreferences, supabase, type AppUserProfile, type UserPreferences } from './supabase';
+import { fetchProfile, fetchPreferences, supabase, type AppUserProfile, type UserPreferences } from '@/lib/supabase';
 
 export const DEFAULT_WIDGET_ORDER = [
-  'inspiration', 'fact', 'goals', 'conversations', 'activity', 'quickActions',
+  'inspiration', 'fact', 'goals', 'conversations', 'connectionActivity', 'activity', 'quickActions',
 ];
 export const ALL_WIDGET_IDS = [...DEFAULT_WIDGET_ORDER, 'weather', 'dailyQuestion', 'music', 'savedQuotesShortcut'] as const;
 
@@ -30,6 +30,7 @@ interface Workspace {
   loading: boolean;
   error: string | null;
   profile: AppUserProfile | null;
+  setProfile: (p: AppUserProfile) => void;
   prefs: UserPreferences;
   setPrefs: (p: UserPreferences) => void;
   resetPrefs: () => void;
@@ -39,6 +40,7 @@ const WorkspaceContext = createContext<Workspace>({
   loading: true,
   error: null,
   profile: null,
+  setProfile: () => {},
   prefs: DEFAULT_PREFS,
   setPrefs: () => {},
   resetPrefs: () => {},
@@ -106,7 +108,7 @@ export function WorkspaceProvider({ children }: { children: ReactNode }) {
   }
 
   const value = useMemo(
-    () => ({ loading, error, profile, prefs, setPrefs, resetPrefs }),
+    () => ({ loading, error, profile, setProfile, prefs, setPrefs, resetPrefs }),
     [loading, error, profile, prefs],
   );
 

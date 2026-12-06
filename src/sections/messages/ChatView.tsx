@@ -1,7 +1,7 @@
 import { useEffect, useRef, useState } from 'react';
 import {
-  ArrowLeft, CheckCheck, Info, Mic, MoreVertical, Paperclip, Phone, Plus, Send,
-  Smile, SquarePen, Video, X,
+  ArrowLeft, CheckCheck, Info, Mic, Paperclip, Phone, Plus,
+  Send, Smile, Video, X,
 } from 'lucide-react';
 import type { ChatMessage, Conversation } from '@/lib/types';
 import { Avatar } from '@/components/ui';

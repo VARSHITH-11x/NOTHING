@@ -1,6 +1,6 @@
 import { Bell, Search } from 'lucide-react';
 import { useWorkspace } from '@/context/WorkspaceContext';
-import { Avatar } from '../components/ui';
+import { Avatar } from '@/components/ui';
 
 function greetingFor(hour: number) {
   if (hour < 5) return 'Good night';
